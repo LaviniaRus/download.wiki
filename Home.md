@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html>
-<title>HTML Tutorial</title>
+<title></title>
 <body>
 <a href="FairInvestment.apk" download><button>Download</button></a>
 </body>
